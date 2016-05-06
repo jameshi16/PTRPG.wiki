@@ -26,16 +26,16 @@ Now, we write your script class. For example, we want to expand on an event:
          {
             game.player.setPlayerName("World is destoryed");
          }
-   bool canExecute (Game @game) { return true; }
+    bool canExecute (Game @game) { return true; }
     }
 
 
 In this case, to load this class, you will need to modify your loading function to:
     void jameshi16-DestroyTheWorld()
-{
-  EventDestoryTheWorld edtw;
-  edtw.AddToGame();
-}
+    {
+      EventDestoryTheWorld edtw;
+      edtw.AddToGame();
+    }
 
 
 As you can see, I did an .AddToGame() to the object edtw I created. This is why loading functions are important, because it is how the Text RPG is able to register new objects.
