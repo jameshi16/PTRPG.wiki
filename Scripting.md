@@ -10,7 +10,7 @@ This will give you access to scripting for the game.
 
 Now, this step is extremely crucial. Productivity Text RPG will read the very first function you write in the script as the loading function.
 
-`void jameshi16-DestroyTheWorld()
+    `void jameshi16-DestroyTheWorld()
     {
         //Do loading stuff
     }
