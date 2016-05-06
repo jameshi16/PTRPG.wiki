@@ -31,6 +31,7 @@ Now, we write your script class. For example, we want to expand on an event:
 
 
 In this case, to load this class, you will need to modify your loading function to:
+
     void jameshi16-DestroyTheWorld()
     {
       EventDestoryTheWorld edtw;
